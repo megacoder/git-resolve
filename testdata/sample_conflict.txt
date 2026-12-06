@@ -1,0 +1,22 @@
+# Server Configuration
+host = "0.0.0.0"
+
+<<<<<<< HEAD
+port = 8080
+log_level = "debug"
+=======
+port = 9090
+log_level = "info"
+>>>>>>> origin/main
+
+timeout_seconds = 30
+
+<<<<<<< HEAD
+max_connections = 500
+||||||| merged common ancestors
+max_connections = 100
+=======
+max_connections = 1000
+>>>>>>> origin/main
+
+enable_metrics = true
