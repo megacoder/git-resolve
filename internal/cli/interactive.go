@@ -7,7 +7,7 @@ import (
 	"io"
 	"strings"
 
-	"git-resolve/internal/conflict"
+	"github.com/megacoder/git-resolve/internal/conflict"
 )
 
 // ErrAborted is returned when the user aborts interactive resolution with 'q'.

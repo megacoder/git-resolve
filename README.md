@@ -20,19 +20,21 @@ Because the executable is named `git-resolve`, installing it on your `PATH` auto
 
 ## Install as `git resolve`
 
-Install directly into your Go bin directory (make sure `$(go env GOPATH)/bin` is on your `PATH`):
+Install directly from GitHub into your Go bin directory (make sure `$(go env GOPATH)/bin` is on your `PATH`):
 
 ```sh
+go install github.com/megacoder/git-resolve/cmd/git-resolve@latest
+```
+
+Or clone and install locally:
+
+```sh
+git clone https://github.com/megacoder/git-resolve.git
+cd git-resolve
 go install ./cmd/git-resolve
 ```
 
-Or build locally:
-
-```powershell
-go build -o git-resolve.exe ./cmd/git-resolve
-```
-
-Once `git-resolve` (or `git-resolve.exe` on Windows) is in a directory on your `PATH`, Git automatically discovers it as `git resolve`.
+See [BUILD.md](BUILD.md) for detailed build, install, and uninstall instructions, and [LICENSE.md](LICENSE.md) for license terms.
 
 ## Usage
 

@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	"git-resolve/internal/conflict"
+	"github.com/megacoder/git-resolve/internal/conflict"
 )
 
 // Version is the application version reported by --version.

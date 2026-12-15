@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"git-resolve/internal/conflict"
+	"github.com/megacoder/git-resolve/internal/conflict"
 )
 
 // IO holds the streams and terminal flags used by App.Run.

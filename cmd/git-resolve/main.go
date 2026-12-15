@@ -4,7 +4,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"git-resolve/internal/cli"
+	"github.com/megacoder/git-resolve/internal/cli"
 )
 
 func main() {

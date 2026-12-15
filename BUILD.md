@@ -2,6 +2,8 @@
 
 `git-resolve` uses only the Go standard library (no external dependencies).
 
+Repository: `https://github.com/megacoder/git-resolve.git`
+
 ## Prerequisites
 
 - **Go** 1.24 or newer (`go version`)
@@ -9,9 +11,12 @@
 
 ---
 
-## Build
+## Clone & Build
 
-From the repository root:
+```sh
+git clone https://github.com/megacoder/git-resolve.git
+cd git-resolve
+```
 
 ### Windows (PowerShell)
 
@@ -51,9 +56,13 @@ GOOS=windows GOARCH=amd64 go build -o git-resolve.exe ./cmd/git-resolve
 
 Git automatically exposes any executable named `git-resolve` (or `git-resolve.exe` on Windows) located on your `PATH` as the subcommand `git resolve`.
 
-### Option 1: Install with `go install` (Recommended)
+### Option 1: Install Directly from GitHub (Recommended)
 
-From the repository root:
+```sh
+go install github.com/megacoder/git-resolve/cmd/git-resolve@latest
+```
+
+Or from a local clone:
 
 ```sh
 go install ./cmd/git-resolve
@@ -63,7 +72,7 @@ This installs the binary into `$(go env GOBIN)` if set, or `$(go env GOPATH)/bin
 
 Make sure that directory is on your `PATH`:
 
-- **Windows (PowerShell)** — check and add to your user `PATH` if missing:
+- **Windows (PowerShell)** - check and add to your user `PATH` if missing:
   ```powershell
   $goBin = if ($env:GOBIN) { $env:GOBIN } else { Join-Path (go env GOPATH) "bin" }
   $goBin
@@ -75,7 +84,7 @@ Make sure that directory is on your `PATH`:
   ```
   Restart your terminal after updating `PATH`.
 
-- **Linux / macOS** — add to `~/.bashrc` or `~/.zshrc` if not already present:
+- **Linux / macOS** - add to `~/.bashrc` or `~/.zshrc` if not already present:
   ```sh
   export PATH="$(go env GOPATH)/bin:$PATH"
   ```
@@ -144,4 +153,3 @@ From the repository root:
   ```
 
 To verify removal, check that `git resolve --version` no longer resolves to a binary (`git: 'resolve' is not a git command`).
-
